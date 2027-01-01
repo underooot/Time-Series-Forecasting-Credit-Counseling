@@ -65,6 +65,6 @@ images/                        Chart
 
 Excel (formulas, Solver), Holt-Winters, exponential smoothing, moving averages
 
-## Team
+## Contact
 
-Team project for the PGDM (Analytics) at SOIL School of Business Design. Repository by Utkarsh Suman | [LinkedIn](https://linkedin.com/in/utkarsh372)
+Utkarsh Suman | [LinkedIn](https://linkedin.com/in/utkarsh372)
